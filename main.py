@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I overslept because my dream had a sequel and the credits kept rolling."
+TEXT = "I overslept because my alarm and I are in couples therapy and it needed space this morning."
 
 
 def main():
